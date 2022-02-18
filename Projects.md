@@ -1,3 +1,3 @@
 ## Projects that utilize Graphik
-- [Rock Paper Scissors](https://github.com/dmccoystephenson/Rock-Paper-Scissors)
-- [Tic Tac Toe](https://github.com/dmccoystephenson/Tic-Tac-Toe)
+- [Rock Paper Scissors 2D](https://github.com/dmccoystephenson/Rock-Paper-Scissors-2D)
+- [Tic Tac Toe 2D](https://github.com/dmccoystephenson/Tic-Tac-Toe-2D)
